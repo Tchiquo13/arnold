@@ -133,7 +133,7 @@ h3{font-size:1.16rem;font-weight:700}
 /* ── Bande d'écrans ── */
 .shots{margin-top:44px;display:grid;gap:22px;grid-template-columns:repeat(4,1fr)}
 @media(max-width:900px){
-  .shots{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;
+  .shots{display:flex;gap:18px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;
          padding-bottom:14px;margin-left:calc(var(--gut)*-1);margin-right:calc(var(--gut)*-1);
          padding-left:var(--gut);padding-right:var(--gut)}
   .shot{flex:0 0 74%;scroll-snap-align:center}
